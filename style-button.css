@@ -1,0 +1,81 @@
+button {
+    /*
+
+
+    border-radius: 10px;
+    border: 4px double #cccccc;
+    transition: all 0.5s;
+    */
+    display: block;
+    background-color: #353531;
+    color: #E7EDEF;
+    text-align: center;
+    font-size: 10px;
+    width: 95%;
+    height: 100%;
+    border-style: none;
+    cursor: pointer;
+    margin-top: 1.3px;
+    margin-right: 20px;
+
+}
+
+button span {
+    cursor: pointer;
+    display: inline-block;
+    position: relative;
+    transition: 0s;
+}
+
+button span:after {
+    content: '\00bb';
+    position: absolute;
+    opacity: 0;
+    top: 0;
+    right: -20px;
+    transition: 0.5s;
+}
+
+button:hover {
+    background-color: #E7EDEF;
+    color: #353531;
+}
+
+button:hover span {
+    padding-right: 25px;
+}
+
+button:hover span:after {
+    opacity: 1;
+    right: 0;
+}
+
+
+select {
+    -webkit-appearance: button;
+    -moz-appearance: button;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    user-select: none;
+    -webkit-padding-end: 0px;
+    -moz-padding-end: 0px;
+    -webkit-padding-start: 0px;
+    -moz-padding-start: 0px;
+
+
+    display: block;
+    background-color: #353531;
+    color: #E7EDEF;
+    text-align: center;
+    font-size: 10px;
+    width: 95%;
+    height: 100%;
+    border-style: none;
+    cursor: pointer;
+    margin-top: 1.3px;
+    margin-right: 20px;
+    
+    text-overflow: ellipsis;
+    overflow: hidden;
+    white-space: nowrap;
+}

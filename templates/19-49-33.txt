@@ -1,0 +1,67 @@
+
+Zense by Max Severin Rodenkirchen 
+These are the values of the Zense Interface 
+These codelines are only useful combined with the original js code. 
+It was saved at: hour 19, minute 49, second 33
+   
+  //=================================================POSITION SLIDERS
+   
+  sliderVolume = createSlider(0,1,1,0.0001);
+  selectShape=createSelect('Change Shape');
+    selectShape.option('Circle');
+    selectShape.option('Oval');
+   selectShape.option('Semicircle');
+   selectShape.option('Line');
+   selectShape.option('Square');
+   selectShape.option('Rhombus');
+   selectShape.option('Rectangle');
+   selectShape.option('Trapezoid');
+   selectShape.option('Parallelogram');
+   selectShape.option('Cross');
+   selectShape.option('Triangle');
+   selectShape.option('Star');
+   selectShape.option('Pentagon');
+   selectShape.option('Hexagon');
+   selectShape.option('Octagon');
+  selectShape.selected('Oval');
+  // selectShape.style('background-color', 'orange') 
+  sliderSize = createSlider(10, height-3.5,640.4,0.00001);
+  sliderRotate = createSlider(0, 360,0,0.01);
+  sliderRotateAuto = createSlider(0,25,13.23,0.01);
+  sliderBgHue = createSlider(0,360,189)
+  sliderBgSat = createSlider(0,100,21)
+  sliderBgBri = createSlider(0,100,79)
+  sliderStrokeAmount = createSlider(0,0.5,0.0055,0.0001)
+  sliderStrokeHue = createSlider(0,360,200);
+  sliderStrokeSat = createSlider(0,100,46);
+  sliderStrokeBri = createSlider(0,100,100);
+  sliderStrokeAlpha = createSlider(0,1,0.1581,0.0001);
+  sliderFillHue = createSlider(0,360,196);
+  sliderFillSat = createSlider(0,100,47);
+  sliderFillBri = createSlider(0,100,64);
+  sliderFillAlpha = createSlider(0,1,1,0.0001);
+  sliderPositionX = createSlider(0, 1, 0.5,  0.05)
+  sliderPositionY = createSlider(0, 1, 0.5, 0.05)
+   
+  //=================================================POSITION CHECKBOXES
+   
+  checkShapeRepeat = createCheckbox(' Repeat', false);
+  checkScaleAuto = createCheckbox(' Automate',  true);
+  checkBG = createCheckbox (' Enable', false);
+  checkBgHue = createCheckbox(' Automate',  false)
+  checkBgSat = createCheckbox(' Automate',  false)
+  checkBgBri = createCheckbox(' Automate',  false)
+  checkStroke = createCheckbox(' Enable',  true);
+  checkStrokeWeightAuto = createCheckbox(' Automate',  false)
+  checkStrokeHue = createCheckbox(' Automate',  false);
+  checkStrokeSat = createCheckbox(' Automate',  false);
+  checkStrokeBri = createCheckbox(' Automate',  true);
+  checkStrokeAlpha = createCheckbox(' Automate',  false);
+  checkFill = createCheckbox(' Enable',  false)
+  checkFillHue = createCheckbox(' Automate',  false);
+  checkFillSat = createCheckbox(' Automate',  false);
+  checkFillBri = createCheckbox(' Automate',  false);
+  checkFillAlpha = createCheckbox(' Automate', false);
+  checkPositionXAuto = createCheckbox(' Automate',  false)
+  checkPositionYAuto = createCheckbox(' Automate',  false);
+  paintMode = createCheckbox(' PAINT MODE',  true);

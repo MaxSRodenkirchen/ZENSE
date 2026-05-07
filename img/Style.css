@@ -1,0 +1,146 @@
+@font-face {
+    font-family: 'plex_sans';
+    src: url("../fonts/IBMPlexSans-Regular-Latin1.woff") format('woff');
+}
+
+
+@font-face {
+    font-family: 'plex_serif';
+    src: url("../fonts/IBMPlexSerif-Regular-Latin1.woff") format('woff');
+}
+
+
+/* Grund: Margin für alle Elemente rausnehmen wegen Sternchen */
+
+* {
+    margin: 0;
+}
+
+/* Grund: Boxsizing / Font / root-font-size */
+
+html {
+    font-size: 18px;
+}
+
+
+p {
+    font-size: 0.9rem;
+    padding-bottom: 0rem;
+    text-indent: 4rem;
+    color: rgb(255, 255, 255);
+
+}
+
+body {
+font-family: 'plex_sans';
+    hyphens: auto;
+    padding-right: 2rem;
+    background-color: #690064;
+    /*cursor: url("../img/Unbenannt-1.png"), auto;*/
+}
+
+
+#container {
+    display: flex;
+    height: 100vh;
+    width: 100vw;
+    overflow: hidden;
+    flex-direction:row;
+    cursor: url("../img/mouse2.svg"), auto;
+}
+
+
+#eins {
+    background-color: rgb(0, 62, 119);
+    overflow-y: scroll;
+    width: 33%;
+    padding: 1rem;
+
+}
+
+#zwei {
+    background-color: rgb(0, 116, 124);
+    overflow-y: scroll;
+    width: 33%;
+    padding: 1rem;
+
+}
+
+#drei {
+    background-color: rgb(0, 127, 150);
+    overflow-y: scroll;
+    width: 33%;
+    padding: 1rem;
+}
+h1 {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    text-transform: uppercase;
+}
+h3 {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+a {
+    color: rgb(255, 213, 238);
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 0.7rem;
+}
+
+a:hover {
+    color: rgb(77, 255, 246);
+}
+
+img {
+    width: 100%;
+}
+iframe {
+    width: 100%;
+}
+
+img:hover {
+    /*filter: blur(4px);*/
+}
+
+::-webkit-scrollbar { 
+    display: none; /* Chrome Safari */
+}
+
+
+@media screen and (max-width: 900px) {
+
+    a {
+        color: rgb(188, 255, 162);
+    }
+    
+    a:hover {
+        color: rgb(210, 255, 221);
+    }
+    #eins {
+        background-color: rgb(0, 211, 141);
+        
+    }
+    #zwei {
+        background-color: rgb(44, 212, 170);
+    }
+    #drei {
+        background-color: rgb(32, 221, 205);
+    }
+    html {
+        font-size: 24px;
+    }
+    #container {
+        flex-direction: column;
+    }
+    
+    #eins, #zwei, #drei {
+        width:100vw;
+        height:30%;
+    }
+    
+      }
+
+    
